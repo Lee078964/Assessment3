@@ -1,0 +1,27 @@
+{
+  "name": "elievid-converter-a3-api",
+  "version": "3.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "NODE_ENV=development node index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.899.0",
+    "@aws-sdk/client-dynamodb": "^3.899.0",
+    "@aws-sdk/client-s3": "^3.899.0",
+    "@aws-sdk/client-secrets-manager": "^3.899.0",
+    "@aws-sdk/client-ssm": "^3.899.0",
+    "@aws-sdk/client-sqs": "^3.899.0",
+    "@aws-sdk/lib-dynamodb": "^3.899.0",
+    "@aws-sdk/s3-request-presigner": "^3.899.0",
+    "aws-jwt-verify": "^4.0.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1",
+    "dotenv": "^16.4.5"
+  }
+}
